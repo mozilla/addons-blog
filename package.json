@@ -35,7 +35,7 @@
     "@11ty/eleventy-plugin-rss": "^3.1.0",
     "@prettier/plugin-php": "^0.26.0",
     "acorn-walk": "^8.3.5",
-    "addons-frontend-blog-utils": "^0.37.1",
+    "addons-frontend-blog-utils": "^0.38.0",
     "addons-moz-compare": "^1.4.0",
     "chokidar-cli": "^3.0.0",
     "dompurify": "^3.5.0",
