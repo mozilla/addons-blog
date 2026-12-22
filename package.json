@@ -55,7 +55,7 @@
     "photon-colors": "^3.3.2",
     "postcss": "8.5.32",
     "postcss-url": "10.1.4",
-    "posthtml": "0.16.7",
+    "posthtml": "0.17.0",
     "posthtml-beautify": "0.7.0",
     "posthtml-postcss": "0.6.0",
     "posthtml-urls": "1.0.0",
